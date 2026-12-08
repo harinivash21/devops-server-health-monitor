@@ -65,3 +65,6 @@ df -h /
 echo "================================"
 echo "       CHECK COMPLETED"
 echo "================================"
+
+echo "--------------------------------"
+echo "Server monitoring completed successfully!"
