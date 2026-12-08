@@ -68,3 +68,6 @@ echo "================================"
 
 echo "--------------------------------"
 echo "Server monitoring completed successfully!"
+
+echo "--------------------------------"
+echo "CPU monitoring feature branch test"
